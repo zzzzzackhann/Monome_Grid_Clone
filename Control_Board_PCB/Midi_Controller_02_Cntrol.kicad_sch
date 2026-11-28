@@ -6698,6 +6698,10 @@
 		(uuid "ce34c756-eaa3-4f29-a7dc-c457744b46d8")
 	)
 	(no_connect
+		(at 285.75 95.25)
+		(uuid "d2527ba4-3cea-459c-b413-436ba567bcd2")
+	)
+	(no_connect
 		(at 160.02 96.52)
 		(uuid "eec32e16-c213-40e6-82b2-aac47908eb5e")
 	)
@@ -10846,16 +10850,6 @@
 			(justify left bottom)
 		)
 		(uuid "9240a272-b1c1-48ce-a344-713da7836abb")
-	)
-	(label "SDB"
-		(at 285.75 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "929d0938-a2a4-47f9-8529-d211cd80b3b5")
 	)
 	(label "D+"
 		(at 121.92 83.82 180)
