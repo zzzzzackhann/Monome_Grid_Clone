@@ -19,3 +19,5 @@ FOR NEXT TIME:
 9. Use odd-even headers, not clockwise [for next time]
 
 10. change the test points into ones with holes and get the other kind of pogo pins for programming
+
+11. Redo placement and wiring on control board
