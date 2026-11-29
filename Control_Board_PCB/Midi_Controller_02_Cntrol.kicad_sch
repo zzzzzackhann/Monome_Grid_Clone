@@ -10405,6 +10405,16 @@
 		)
 		(uuid "4caadca1-3cc5-4d08-af09-5f3420f20f6a")
 	)
+	(label "dmux_A3"
+		(at 285.75 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4cd8f876-8c8c-4fdb-a8e4-5226ac533932")
+	)
 	(label "I2C_SCL"
 		(at 284.48 125.73 0)
 		(effects
@@ -10935,26 +10945,6 @@
 		)
 		(uuid "be474d52-a853-4600-b2f9-c38460bb1815")
 	)
-	(label "dmux_A3"
-		(at 285.75 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bec0becd-ddbd-4a0a-98a3-8a47ad51c5d7")
-	)
-	(label "dmux_A2"
-		(at 285.75 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf6b64bb-a4b7-4b05-a5e8-42b86922569c")
-	)
 	(label "COL5"
 		(at 262.89 205.74 0)
 		(effects
@@ -11005,6 +10995,16 @@
 		)
 		(uuid "cb89ea75-972c-4ca8-bf59-a84fbfe35373")
 	)
+	(label "dmux_A2"
+		(at 285.75 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1361c27-392a-43a4-9447-69b8b5d46140")
+	)
 	(label "COL12"
 		(at 250.19 215.9 180)
 		(effects
@@ -11034,16 +11034,6 @@
 			(justify left bottom)
 		)
 		(uuid "d502d4f5-f3a1-4cb3-a15e-df28f7de769e")
-	)
-	(label "dmux_A4"
-		(at 285.75 151.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d52b6fc2-ebf9-4fe9-8be5-62e968aa782a")
 	)
 	(label "ROW6"
 		(at 285.75 92.71 0)
@@ -11124,6 +11114,16 @@
 			(justify left bottom)
 		)
 		(uuid "df8e0dbd-ba02-4048-8bd3-a8ba0fd447e2")
+	)
+	(label "dmux_A4"
+		(at 285.75 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dff54d4f-4ad7-4b4c-820f-0c38f8bda480")
 	)
 	(label "COL13"
 		(at 210.82 219.71 0)
