@@ -6328,12 +6328,6 @@
 		(uuid "1f223f36-a990-408b-976e-d2e685bfb7e1")
 	)
 	(junction
-		(at 270.51 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "22b1fb3a-c1fe-41ee-acc5-e8638695201f")
-	)
-	(junction
 		(at 120.65 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7197,7 +7191,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 78.74) (xy 270.51 82.55)
+			(xy 270.51 71.12) (xy 270.51 82.55)
 		)
 		(stroke
 			(width 0)
@@ -8254,16 +8248,6 @@
 			(type default)
 		)
 		(uuid "bf59b888-ac1a-4542-9a37-4a823d87ff53")
-	)
-	(wire
-		(pts
-			(xy 270.51 71.12) (xy 270.51 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c27a11d4-1ad1-4a46-a66f-d89908a48679")
 	)
 	(wire
 		(pts
@@ -9991,7 +9975,7 @@
 		)
 		(uuid "176b94c3-135f-4167-8d7b-d178aee55128")
 	)
-	(label "I2S_SCL"
+	(label "I2C_SCL"
 		(at 123.19 185.42 180)
 		(effects
 			(font
@@ -10801,7 +10785,7 @@
 		)
 		(uuid "c994aacc-bba4-4701-a455-4db29fc3a9a5")
 	)
-	(label "I2S_SDA"
+	(label "I2C_SDA"
 		(at 123.19 182.88 180)
 		(effects
 			(font
@@ -16583,85 +16567,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 270.51 78.74 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e33e4aca-9cea-4112-8951-67ffdb0e99f1")
-		(property "Reference" "TP10"
-			(at 275.59 77.4699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP 5V"
-			(at 275.59 80.0099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 270.51 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 270.51 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1ed3e26e-4feb-4f0b-815e-8552f643c0d2")
-		)
-		(instances
-			(project "Midi_Controller_02_Cntrol"
-				(path "/8662895e-bdc9-4122-91ab-68cd2b65dd61"
-					(reference "TP10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 361.95 149.86 0)
 		(unit 1)
@@ -16906,10 +16811,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ee02d972-dffd-45d7-a90a-778c9ebf6cdb")
 		(property "Reference" "U2"
-			(at 198.9933 179.07 0)
+			(at 186.69 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16920,7 +16824,7 @@
 			)
 		)
 		(property "Value" "74154"
-			(at 198.9933 181.61 0)
+			(at 186.69 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
